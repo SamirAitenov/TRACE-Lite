@@ -121,4 +121,4 @@ npm run build
 - test.mjs — проверка набора организаторов, ошибочных файлов, синтетической цепочки и совпадения экспорта
 - transactions.csv — вымышленные данные организаторов TRACE Lite, results.csv — вывод программы
 
-Использованы Graphology, graphology-communities-louvain, jsPDF, DejaVu Sans, React, Vite, vite-plugin-singlefile, TypeScript, Lucide React и шрифт Manrope через Fontsource. В подготовке кода применялся ChatGPT. Внешние сервисы для анализа не нужны.
+Использованы Graphology, graphology-communities-louvain, jsPDF, DejaVu Sans, React, Vite, vite-plugin-singlefile, TypeScript, Lucide React и шрифт Manrope через Fontsource.
